@@ -1,6 +1,6 @@
-Sree Ganesaya namaha
+#### Sree Ganesaya namaha
 
- {Sloka}:Brahmee thu Bharathee Bhasha  GeerVagVanee Saraswathee
+> {Sloka}:Brahmee thu Bharathee Bhasha  GeerVagVanee Saraswathee
 
 Amara simha composed a list  of all sanskrit words in poetic style.This is called Amara Kosha
   Another buddhist by name Gunarathaha translated this work into Chinese language in 6 th century AD. As the time of  Amarasimha is not exactly known, Max MUELLER , as per the known time of Gunarathaha,opined that Amarasimha may be prior to 6 AD.
